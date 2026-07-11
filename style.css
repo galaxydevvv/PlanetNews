@@ -1,0 +1,126 @@
+body {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 11px;
+            margin: 0;
+            padding: 0;
+        }
+        a { color: #003399; text-decoration: underline; }
+        a:hover { color: #ff0000; }
+
+        .header {
+            background-color: #ffffff;
+            padding: 5px 10px;
+            border-bottom: 1px solid #999999;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo-area { font-family: "Arial Black", sans-serif; font-size: 24px; color: #003399; }
+        .logo-msn { color: #cc0000; }
+        .search-bar {
+            background-color: #003399;
+            padding: 6px;
+            text-align: center;
+            color: rgb(255, 255, 255);
+            font-weight: bold;
+        }
+
+        .main-layout {
+            display: flex;
+            width: 100%;
+            max-width: 980px;
+            margin: 0 auto;
+        }
+        
+        .col-left {
+            width: 160px;
+            background-color: #e6e6e6;
+            padding: 10px;
+            border-right: 1px solid #cccccc;
+        }
+        .col-left h3 {
+            background-color: #003399;
+            color: white;
+            margin: 0 0 5px 0;
+            padding: 3px;
+            font-size: 11px;
+            text-align: center;
+        }
+        .col-left ul { list-style: none; padding: 0; margin: 0 0 15px 0; }
+        .col-left li { padding: 3px 0; border-bottom: 1px dashed #cccccc; }
+
+        .col-center {
+            flex: 1;
+            padding: 10px 15px;
+        }
+        .news-flash {
+            background-color: #ffffcc;
+            border: 1px solid #ffcc00;
+            padding: 5px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        .headline { font-size: 16px; font-weight: bold; color: #cc0000; margin-bottom: 5px; }
+
+        .col-right {
+            width: 220px;
+            padding: 10px;
+            background-color: #f7f7f7;
+            border-left: 1px solid #cccccc;
+        }
+        .passport-box {
+            border: 1px solid #003399;
+            background-color: #ffffff;
+            padding: 8px;
+            margin-bottom: 15px;
+        }
+        .passport-header {
+            background: #003399;
+            color: white;
+            font-weight: bold;
+            padding: 3px;
+            margin: -8px -8px 8px -8px;
+            text-align: center;
+        }
+        
+        .section-title {
+            background-color: #b5c7de;
+            color: #003399;
+            font-weight: bold;
+            padding: 3px;
+            margin-top: 15px;
+            font-size: 12px;
+        }
+ .footer{background:#fff;color:#000;border-top:1px solid #293238;margin-top:20px;padding:0;font-size:11px;text-align:left}
+.footer-content{width:100%;max-width:980px;margin:0 auto;padding:18px 15px;box-sizing:border-box;display:flex;justify-content:space-between;align-items:flex-start;gap:35px}
+.footer-column{width:190px}
+.footer-column h3,.footer-business h3{color:#000;font-family:Georgia,"Times New Roman",serif;font-size:15px;margin:0 0 7px}
+.footer-column ul{list-style:none;padding:0;margin:0}
+.footer-column li{position:relative;padding:4px 0 4px 20px;border-bottom:1px solid #293238}
+.footer-column li::before{content:"▪";position:absolute;left:9px;color:#000}
+.footer a{color:#003399;text-decoration:none}
+.footer a:hover{color:#f00;text-decoration:underline}
+.footer-business{flex:1;text-align:center;padding-top:25px}
+.footer-business p{margin:5px 0}
+.footer-business .copyright{font-style:italic}
+.footer-business strong{color:#000}
+
+@media(max-width:700px){
+  .footer-content{flex-direction:column;gap:20px}
+  .footer-column,.footer-business{width:100%}
+  .footer-business{padding-top:0;text-align:left}
+}
+        .marquee-container {
+            display:flex;
+            overflow:hidden
+        }
+        .marquee-content {
+            display:flex;
+            flex-shrink:0;
+            min-width:100%;
+            white-space:nowrap;
+            animation:m 30s linear infinite
+        }
+        @keyframes m{0%{transform:translateX(0)}to{transform:translateX(-100%)}}
